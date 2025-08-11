@@ -1,0 +1,110 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: aquamarine;
+}
+
+.box{
+  margin-top: 120px;
+  text-align: center;
+}
+input{
+  border-radius: 53px;
+  padding: 15px 10px;
+}
+button{
+  background-color: blue;
+  border: none;
+  border-radius: 53px;
+  color: white;
+  font-weight: bold;
+  padding: 14px 28px;
+}
+.name{
+  color: rgb(206, 153, 6);
+  font-weight: bold;
+  font-size: 25px;
+}
+
+
+
+
+.boxOne{
+  display: none;
+  margin-top: 120px;
+  text-align: center;
+}
+input{
+  border-radius: 53px;
+  padding: 15px 10px;
+}
+button{
+  background-color: blue;
+  border: none;
+  border-radius: 53px;
+  color: white;
+  font-weight: bold;
+  padding: 14px 28px;
+}
+.err{
+  color: red;
+  font-weight: bolder;
+  font-size: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.boxTwo{
+  display: none;
+  margin-top: 120px;
+  text-align: center;
+}
+input{
+  border-radius: 53px;
+  padding: 15px 10px;
+}
+button{
+  background-color: blue;
+  border: none;
+  border-radius: 53px;
+  color: white;
+  font-weight: bold;
+  padding: 14px 28px;
+}
+.errOne{
+  color: red;
+  font-weight: bolder;
+  font-size: 50px;
+}
+
+
+
+
+
+
+.boxThree{
+  display: none;
+  margin-top: 120px;
+  text-align: center;
+}
+.errThree{
+  color: red;
+  font-weight: bolder;
+  font-size: 50px;
+}
+.errFive{
+  color: red;
+  font-weight: bolder;
+  font-size: 50px;
+  margin-top: 35px;
+}
